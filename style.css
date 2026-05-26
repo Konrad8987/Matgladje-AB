@@ -1,0 +1,122 @@
+.topnav {
+    background-color: #333;
+    overflow: hidden;
+  }
+  
+  .topnav a {
+    float: left;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+  }
+  
+  .topnav a:hover {
+    background-color: #ddd;
+    color: black;
+  }
+  
+  .topnav a.active {
+    background-color: black;
+    color: white;
+  }
+
+body {
+    background-color: rgb(82, 77, 77);
+    height: Auto;
+}
+
+.hem {
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.hem2 img {
+  height: 400px;
+  width: 800px;
+  display: flex;
+  justify-self: center;
+}
+
+footer {
+  border-block: solid lightgrey;
+  background-color: #333;
+  margin-top: 30px;
+}
+
+.kött img {
+  height: 500px;
+  width: 300px;
+  display: flex;
+  justify-items: space-evenly;
+}
+
+.kött {
+  color: white;
+}
+
+.column {
+  float: left;
+  width: 32%;
+  padding: 5px;
+}
+
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.Kuroneko-sama {
+  color: white;
+}
+
+.Kuroneko-sama1 {
+  float: left;
+  width: 32%;
+  padding: 5px;
+}
+
+.Kuroneko-sama::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.Emo {
+  color: white;
+}
+
+.Robin {
+  float: left;
+  width: 32%;
+  padding: 5px;
+}
+
+.Robin::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.Nala {
+  color: white;
+}
+
+.KingKerberus {
+  float: left;
+  width: 32%;
+  padding: 5px;
+}
+
+.KingKerberus::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.broke {
+  color: white;
+}
